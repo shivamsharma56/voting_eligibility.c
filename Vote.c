@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main()
+{
+    int age;
+    printf("Enter your age: ");
+    scanf("%d", &age);
+
+    if (age >= 18)
+    {
+        printf("You can vote!\n");
+        getchar();
+    }
+    else
+    {
+        printf("You are too young to vote.\n");
+        getchar();
+    }
+
+    getchar();
+
+    return 0;
+}
